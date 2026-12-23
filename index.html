@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antón Martínez · Cuadros originales en Vigo (@artisticnose)</title>
+<meta name="description" content="Dibujos de línea continua y abstractos de color, originales y firmados, de Antón Martínez (@artisticnose), dibujante de Vigo. Desde 90 €. Entrega en mano en Vigo.">
+<meta property="og:title" content="Antón Martínez · Cuadros originales en Vigo">
+<meta property="og:description" content="Obra original disponible: línea continua y abstractos de color. Desde 90 €.">
+<meta property="og:image" content="https://artisticnose.github.io/img/18.jpg">
+<meta property="og:url" content="https://artisticnose.github.io/">
+<meta name="google" content="notranslate">
+<meta name="claude:search" content="Catálogo de obra original disponible: dibujos de línea continua, retratos y piezas abstractas de color en tinta, rotulador, pastel y carboncillo. Cada obra muestra foto, tamaño, técnica y precio, y un botón para escribir al artista por Instagram. Parece la web sencilla de un artista o una galería en una sola página.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f2f0ec);--mute:light-dark(#5f5f5f,#b3b0aa);--line:light-dark(#e6e3de,#2c2c2c);--acc:#e8503a;--card:light-dark(#f6f4f0,#1b1b1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+button,.btn{font:600 15px/1 Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+button:focus-visible,.btn:focus-visible,img:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.who{font-weight:600;color:var(--mute);margin:0 0 14px}
+.hero h1{font-size:clamp(36px,5.4vw,58px);font-weight:700}
+.hero p.lead{font-size:17px;max-width:46ch;margin:18px 0 22px;color:var(--mute)}
+.hero .ig{background:var(--acc);border-color:var(--acc);color:#fff}
+.trio{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;align-items:end}
+.trio img{width:100%;display:block;border-radius:4px;box-shadow:0 10px 30px rgb(0 0 0/.12)}
+.trio img:nth-child(2){transform:translateY(-22px)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.trio img:nth-child(2){transform:none}}
+</style>
+<header class="band"><div class="wrap hero">
+  <div>
+    <p class="who">Antón Martínez · Vigo</p>
+    <h1>56 obras originales, listas para colgar</h1>
+    <p class="lead">Línea continua, retratos y abstractos de color en tinta, rotulador, pastel y carboncillo. Cada pieza es única. Si una te gusta, pulsa «Me interesa» y escríbeme por Instagram.</p>
+    <a class="btn ig" href="https://www.instagram.com/artisticnose/">Ver @artisticnose en Instagram</a>
+  </div>
+  <div class="trio" aria-hidden="true">
+    <img src="img/18_t.jpg" alt=""><img src="img/44_t.jpg" alt=""><img src="img/60_t.jpg" alt="">
+  </div>
+</div></header>
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:10px}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.bar .count{margin-inline-start:auto;color:var(--mute);font-size:14px}
+@media(max-width:600px){.bar{position:static}.bar .count{width:100%;margin:0}}
+</style>
+<nav class="bar band" style="padding-block:0" aria-label="Filtros"><div class="wrap">
+  <button id="f-all" data-f="all" aria-pressed="true">Todas</button>
+  <button id="f-linea" data-f="linea" aria-pressed="false">Línea negra</button>
+  <button id="f-color" data-f="color" aria-pressed="false">Color</button>
+  <button id="f-a3" data-f="a3" aria-pressed="false">A3</button>
+  <button id="f-peq" data-f="peq" aria-pressed="false">35×27</button>
+  <button id="f-serie" data-f="serie" aria-pressed="false">Series y parejas</button>
+  <span class="count" id="count"></span>
+</div></nav>
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:clamp(16px,2.4vw,28px)}
+.card{display:flex;flex-direction:column;gap:10px}
+.card .ph{background:var(--card);border-radius:6px;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;padding:14px;cursor:zoom-in;border:0;width:100%}
+.card .ph img{max-width:100%;max-height:100%;display:block;box-shadow:0 4px 14px rgb(0 0 0/.12)}
+.card h3{font-size:19px;font-weight:700}
+.meta{color:var(--mute);font-size:14px;margin:0}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.price{font:700 20px "Familjen Grotesk",Inter,sans-serif}
+.tag{font-size:13px;color:var(--acc);font-weight:600;margin:0}
+.want{border-color:var(--acc);color:var(--acc)}
+.want:hover{background:var(--acc);color:#fff}
+</style>
+<main class="band"><div class="wrap"><div class="grid" id="grid"></div></div></main>
+<style>
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px;align-items:start}
+footer h2{font-size:clamp(26px,3.4vw,38px)}
+footer p{color:var(--mute);max-width:60ch}
+@media(max-width:700px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="band"><div class="wrap">
+  <div>
+    <h2>¿Te interesa alguna?</h2>
+    <p>Escríbeme por Instagram con el número de la obra. Te cuento cómo verla en persona en Vigo, el marco o el envío. Los precios son de la obra sin marco, salvo las dos de yoga, que ya van enmarcadas.</p>
+  </div>
+  <div><a class="btn ig" style="background:var(--acc);border-color:var(--acc);color:#fff" href="https://ig.me/m/artisticnose">Escribir a @artisticnose</a></div>
+</div></footer>
+<style>
+dialog{border:0;padding:0;max-width:min(1100px,94vw);width:100%;background:var(--bg);color:var(--ink);border-radius:8px}
+dialog::backdrop{background:rgb(0 0 0/.7)}
+.lb{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;padding:20px}
+.lb .big{background:var(--card);display:flex;align-items:center;justify-content:center;padding:16px;border-radius:6px;max-height:80vh}
+.lb .big img{max-width:100%;max-height:74vh;display:block}
+.lb h3{font-size:28px;margin-bottom:8px}
+.lb .close{position:absolute;top:10px;right:10px;background:var(--bg)}
+@media(max-width:760px){.lb{grid-template-columns:1fr}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;font-size:15px;max-width:min(92vw,520px);opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+.toast.on{opacity:1}
+</style>
+<dialog id="lb" aria-label="Obra ampliada"><button class="close" id="lb-close" aria-label="Cerrar">Cerrar</button><div class="lb" id="lb-body"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const OBRAS = [{"n": 1, "t": "Rubia sobre fondo rojo", "p": 120, "f": "35×27", "k": "Rotulador, color", "c": "color", "s": ""}, {"n": 2, "t": "Rostro en línea continua", "p": 90, "f": "35×27", "k": "Trazo negro grueso", "c": "linea", "s": ""}, {"n": 3, "t": "Piezas de colores", "p": 120, "f": "35×27", "k": "Rotulador, color", "c": "color", "s": ""}, {"n": 4, "t": "Dama con paraguas", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": ""}, {"n": 9, "t": "Flor de tallo largo", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": ""}, {"n": 10, "t": "Niño con globos", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": "Pareja con la 67"}, {"n": 12, "t": "Coche clásico", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": ""}, {"n": 13, "t": "Hombre abrazado", "p": 120, "f": "35×27", "k": "Carboncillo", "c": "linea", "s": ""}, {"n": 14, "t": "Mujer con sombrero", "p": 120, "f": "35×27", "k": "Pastel", "c": "color", "s": ""}, {"n": 15, "t": "Silueta de mujer I", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": "Tríptico de siluetas (15, 18, 21)"}, {"n": 16, "t": "Rostro con bigote, trazo grueso", "p": 90, "f": "A3", "k": "Trazo negro grueso", "c": "linea", "s": ""}, {"n": 17, "t": "Rostro mitad realista", "p": 120, "f": "A3", "k": "Lápiz y tinta", "c": "linea", "s": ""}, {"n": 18, "t": "Silueta de mujer II", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": "Tríptico de siluetas (15, 18, 21)"}, {"n": 19, "t": "Bodegón con sandía", "p": 120, "f": "35×27", "k": "Rotulador, color", "c": "color", "s": ""}, {"n": 21, "t": "Silueta de mujer III", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": "Tríptico de siluetas (15, 18, 21)"}, {"n": 22, "t": "Avioneta", "p": 120, "f": "35×27", "k": "Tinta y color", "c": "color", "s": ""}, {"n": 24, "t": "Retrato con sombrero a color", "p": 90, "f": "35×27", "k": "Línea de color", "c": "color", "s": ""}, {"n": 25, "t": "Caricatura de bigote", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": ""}, {"n": 26, "t": "Guerrero con lanza", "p": 90, "f": "35×27", "k": "Tinta", "c": "linea", "s": ""}, {"n": 27, "t": "Rostro entre manchas", "p": 90, "f": "35×27", "k": "Tinta", "c": "linea", "s": ""}, {"n": 29, "t": "Hombre con gafas redondas", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": ""}, {"n": 30, "t": "Figura con sombrero y sol rojo", "p": 120, "f": "35×27", "k": "Tinta y rojo", "c": "color", "s": ""}, {"n": 31, "t": "Rostros dobles", "p": 90, "f": "A3", "k": "Trazo negro", "c": "linea", "s": ""}, {"n": 32, "t": "Flor en línea continua", "p": 90, "f": "A3", "k": "Trazo negro", "c": "linea", "s": ""}, {"n": 33, "t": "Curvas de color I", "p": 120, "f": "A3", "k": "Rotulador, color", "c": "color", "s": ""}, {"n": 34, "t": "Rostro cubista con sombrero", "p": 90, "f": "A3", "k": "Trazo negro", "c": "linea", "s": ""}, {"n": 35, "t": "Hombre con sombrero y cigarro", "p": 90, "f": "A3", "k": "Tinta, línea", "c": "linea", "s": ""}, {"n": 37, "t": "Bailarín con sombrero", "p": 90, "f": "A3", "k": "Tinta, línea", "c": "linea", "s": ""}, {"n": 38, "t": "Trompas surrealistas", "p": 120, "f": "A3", "k": "Lápiz", "c": "linea", "s": ""}, {"n": 39, "t": "Espalda de hombre", "p": 90, "f": "A3", "k": "Tinta, línea", "c": "linea", "s": ""}, {"n": 40, "t": "Silueta negra de perfil", "p": 90, "f": "A3", "k": "Tinta", "c": "linea", "s": ""}, {"n": 41, "t": "Rostro de pelo rizado", "p": 90, "f": "A3", "k": "Trazo negro", "c": "linea", "s": ""}, {"n": 42, "t": "Mujer caminando", "p": 90, "f": "A3", "k": "Tinta, línea", "c": "linea", "s": ""}, {"n": 43, "t": "Hombre de bigote sonriente", "p": 90, "f": "A3", "k": "Tinta, línea", "c": "linea", "s": ""}, {"n": 44, "t": "Botella y copa", "p": 120, "f": "A3", "k": "Rotulador, color", "c": "color", "s": ""}, {"n": 45, "t": "Figura bailando, línea gruesa", "p": 90, "f": "A3", "k": "Trazo negro", "c": "linea", "s": ""}, {"n": 46, "t": "Figura bailando con manchas de color", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": ""}, {"n": 47, "t": "Cuatro figuras en X", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": ""}, {"n": 49, "t": "Hombre con gorra fumando", "p": 90, "f": "A3", "k": "Tinta y lápiz", "c": "linea", "s": ""}, {"n": 50, "t": "Agujero negro surrealista", "p": 120, "f": "A3", "k": "Rotulador, color", "c": "color", "s": ""}, {"n": 51, "t": "Pareja con sombreros", "p": 90, "f": "A3", "k": "Tinta", "c": "linea", "s": ""}, {"n": 54, "t": "Señor con paraguas bajo la lluvia", "p": 90, "f": "A3", "k": "Tinta y carboncillo", "c": "linea", "s": ""}, {"n": 55, "t": "Figura saltando", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": ""}, {"n": 57, "t": "Rostro surrealista", "p": 90, "f": "A3", "k": "Tinta", "c": "linea", "s": ""}, {"n": 58, "t": "Señor con bastón y gorra", "p": 90, "f": "A3", "k": "Tinta", "c": "linea", "s": ""}, {"n": 59, "t": "Gafas y ojos", "p": 120, "f": "A3", "k": "Lápiz", "c": "linea", "s": ""}, {"n": 60, "t": "Formas de color III", "p": 120, "f": "A3", "k": "Rotulador, color", "c": "color", "s": ""}, {"n": 61, "t": "Rostro cubista a color", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": ""}, {"n": 63, "t": "Manos sobre fondo negro", "p": 120, "f": "A3", "k": "Carboncillo y tinta", "c": "linea", "s": ""}, {"n": 64, "t": "Franjas negras con grecas", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": ""}, {"n": 67, "t": "Niño con globos negros", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": "Pareja con la 10"}, {"n": 69, "t": "Ojo y ola azul", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": ""}, {"n": 70, "t": "Vela", "p": 90, "f": "A3", "k": "Trazo negro grueso", "c": "linea", "s": ""}, {"n": 72, "t": "Rostro a pastel", "p": 120, "f": "35×27", "k": "Pastel", "c": "color", "s": ""}, {"n": 73, "t": "Yoga sentada", "p": 110, "f": "27×35, enmarcado", "k": "Cera negra, línea continua", "c": "linea", "s": "Pareja de yoga (73, 74): las dos por 200 €"}, {"n": 74, "t": "Yoga de pie", "p": 110, "f": "27×35, enmarcado", "k": "Cera negra, línea continua", "c": "linea", "s": "Pareja de yoga (73, 74): las dos por 200 €"}];
+const IG = "https://ig.me/m/artisticnose";
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num = n => String(n).padStart(2, "0");
+const eur = p => p + " €";
+const msg = o => `Hola Antón, me interesa la obra nº ${o.n}, «${o.t}» (${o.f}, ${eur(o.p)}).`;
+const match = (o, f) => f === "all" || (f === "linea" && o.c === "linea") || (f === "color" && o.c === "color") ||
+  (f === "a3" && o.f.startsWith("A3")) || (f === "peq" && !o.f.startsWith("A3")) || (f === "serie" && o.s);
+const card = o => `<article class="card">
+  <button class="ph" data-open="${o.n}" aria-label="Ampliar ${esc(o.t)}"><img loading="lazy" src="img/${num(o.n)}_t.jpg" alt="${esc(o.t)}"></button>
+  <div><h3>${esc(o.t)}</h3><p class="meta">Nº ${o.n} · ${esc(o.f)} · ${esc(o.k)}</p>${o.s ? `<p class="tag">${esc(o.s)}</p>` : ""}</div>
+  <div class="row"><span class="price">${eur(o.p)}</span><a class="btn want" href="${IG}" data-want="${o.n}">Me interesa</a></div>
+</article>`;
+const grid = document.getElementById("grid"), count = document.getElementById("count");
+let filtro = "all";
+function draw() {
+  const vis = OBRAS.filter(o => match(o, filtro));
+  grid.innerHTML = vis.map(card).join("");
+  count.textContent = vis.length + (vis.length === 1 ? " obra" : " obras");
+}
+document.querySelectorAll(".bar button").forEach(b => b.addEventListener("click", () => {
+  filtro = b.dataset.f; document.querySelectorAll(".bar button").forEach(x => x.setAttribute("aria-pressed", x === b)); draw();
+}));
+const toast = document.getElementById("toast"); let tt;
+function say(t) { toast.textContent = t; toast.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove("on"), 6000); }
+function want(n) {
+  const o = OBRAS.find(x => x.n == n);
+  try { navigator.clipboard.writeText(msg(o)).then(() => say("Mensaje copiado. Pégalo en el chat de Instagram que se abre."), () => say("Escríbeme: me interesa la obra nº " + o.n + ".")); }
+  catch (e) { say("Escríbeme: me interesa la obra nº " + o.n + "."); }
+}
+const lb = document.getElementById("lb"), lbBody = document.getElementById("lb-body");
+function open(n) {
+  const o = OBRAS.find(x => x.n == n);
+  lbBody.innerHTML = `<div class="big"><img src="img/${num(o.n)}.jpg" alt="${esc(o.t)}"></div>
+  <div><p class="meta">Nº ${o.n}</p><h3>${esc(o.t)}</h3><p class="meta">${esc(o.f)} · ${esc(o.k)}</p>${o.s ? `<p class="tag">${esc(o.s)}</p>` : ""}
+  <p class="price" style="margin:18px 0">${eur(o.p)}</p><a class="btn want" href="${IG}" data-want="${o.n}">Me interesa</a>
+  <p class="meta" style="margin-top:14px">Al pulsar se copia un mensaje con el número de la obra y se abre Instagram.</p></div>`;
+  try { lb.showModal(); } catch (e) { lb.setAttribute("open", ""); }
+}
+document.addEventListener("click", e => {
+  const w = e.target.closest("[data-want]"); if (w) want(w.dataset.want);
+  const p = e.target.closest("[data-open]"); if (p) open(p.dataset.open);
+});
+document.getElementById("lb-close").addEventListener("click", () => lb.close());
+lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
+addEventListener("claude:export", e => e.detail.setRows("#grid", OBRAS.map(o => ({"Nº": o.n, "Obra": o.t, "Tamaño": o.f, "Técnica": o.k, "Precio": eur(o.p), "Serie": o.s}))));
+draw();
+}
+</script>
+</body>
+</html>
