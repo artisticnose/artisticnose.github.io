@@ -10,90 +10,91 @@
 <meta property="og:image" content="https://artisticnose.github.io/img/18.jpg">
 <meta property="og:url" content="https://artisticnose.github.io/">
 <meta name="google" content="notranslate">
-<meta name="claude:search" content="Catálogo de obra original disponible: dibujos de línea continua, retratos y piezas abstractas de color en tinta, rotulador, pastel y carboncillo. Cada obra muestra foto, tamaño, técnica y precio, y un botón para escribir al artista por Instagram. Parece la web sencilla de un artista o una galería en una sola página.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f2f0ec);--mute:light-dark(#5f5f5f,#b3b0aa);--line:light-dark(#e6e3de,#2c2c2c);--acc:#e8503a;--card:light-dark(#f6f4f0,#1b1b1b)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@font-face{font-family:Anton;src:url(fonts/anton-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light;--gris:#f3f2ef;--blanco:#fff;--ink:#141414;--mute:#6b6966;--line:#e2e0dc;--acc:#e8503a}
 *{box-sizing:border-box;min-width:0}
-html,body{margin:0}body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Familjen Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+html{scroll-behavior:smooth}
+html,body{margin:0}
+body{background:var(--gris);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:600}
 a{color:inherit}
-.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin-inline:auto}
-button,.btn{font:600 15px/1 Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
-button:focus-visible,.btn:focus-visible,img:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.big{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+.pad{padding-inline:max(4vw,16px)}
+.wrap{max-width:1320px;margin-inline:auto}
+.btn{font:600 15px/1 Inter,sans-serif;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* cabecera */
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;border-bottom:1px solid var(--line)}
+.logo{font-size:26px;text-decoration:none}
+.top nav{display:flex;gap:clamp(16px,4vw,56px);font-size:15px}
+.top nav a{text-decoration:none}
+.top nav a:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* paneles tipo Suso33 */
+.panels{display:grid;grid-template-columns:repeat(3,1fr);margin-block:20px 0;height:min(80vh,780px);min-height:420px}
+.panel{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-decoration:none;color:#fff;background:#222}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease,filter .5s}
+.panel::after{content:"";position:absolute;inset:0;background:rgb(0 0 0/.42);transition:background .4s}
+.panel span{position:relative;z-index:1;font-size:clamp(52px,8.4vw,128px);color:rgb(255 255 255/.86);text-shadow:0 2px 18px rgb(0 0 0/.25)}
+.panel:hover img{transform:scale(1.04)}
+.panel:hover::after{background:rgb(0 0 0/.25)}
+@media(max-width:600px){.logo{font-size:21px}.top nav{gap:14px;font-size:14px}}
+@media(max-width:700px){.panels{grid-template-columns:1fr;height:auto;min-height:0}.panel{height:34vh;min-height:200px}}
+
+/* frase */
+.intro{padding-block:clamp(48px,8vw,110px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,4vw,64px);align-items:end}
+.intro .kick{font-size:clamp(40px,6vw,84px)}
+.intro p{margin:0;font-size:clamp(17px,1.6vw,20px);max-width:52ch}
+.intro p + p{margin-top:12px;color:var(--mute);font-size:15px}
+@media(max-width:700px){.intro{grid-template-columns:1fr}}
+
+/* catálogo tipo galería */
+.obra{background:var(--blanco);padding-block:clamp(36px,6vw,80px)}
+.filtros{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:clamp(32px,5vw,64px)}
+.filtros button{font:inherit;font-size:15px;background:none;border:0;padding:6px 0;color:var(--mute);cursor:pointer;border-bottom:2px solid transparent}
+.filtros button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.filtros .count{margin-inline-start:auto;color:var(--mute);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(40px,6vw,88px) clamp(24px,5vw,72px)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.grid{gap:36px 16px}}
+.card .ph{display:flex;align-items:flex-end;justify-content:center;aspect-ratio:4/5;width:100%;border:0;background:none;padding:0;cursor:zoom-in}
+.card .ph img{max-width:100%;max-height:100%;display:block;box-shadow:0 6px 22px rgb(0 0 0/.10);transition:transform .3s}
+.card .ph:hover img{transform:translateY(-4px)}
+.card .txt{margin-top:18px;font-size:14px;line-height:1.45}
+.card h3{font-size:15px}
+.card .meta{color:var(--mute);margin:2px 0 0}
+.card .tag{color:var(--acc);margin:2px 0 0}
+.card .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:10px;flex-wrap:wrap}
+.card .price{font-weight:600;font-size:15px}
+.card .want{color:var(--acc);font-weight:600;text-decoration:none;font-size:14px}
+.card .want:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* contacto */
+.contacto{padding-block:clamp(56px,9vw,120px);text-align:center}
+.contacto h2{font-size:clamp(46px,8vw,120px)}
+.contacto p{max-width:56ch;margin:22px auto 28px;color:var(--mute)}
+.contacto .alt{display:block;margin-top:18px;font-size:15px;color:var(--ink)}
+.pie{text-align:center;padding-block:10px 28px;color:var(--mute);font-size:13px}
+.pie img{display:block;height:130px;width:auto;margin:0 auto 8px;mix-blend-mode:multiply;filter:grayscale(1) brightness(1.18) contrast(1.6);opacity:.7}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:10px;font-size:15px;max-width:min(92vw,520px);opacity:0;pointer-events:none;transition:opacity .2s;z-index:200000}
+.toast.on{opacity:1}
+.pp{position:fixed;inset:0;background:rgb(0 0 0/.6);display:none;align-items:center;justify-content:center;z-index:300000;padding:16px}
+.pp.on{display:flex}
+.pp .box{background:#fff;color:var(--ink);border-radius:14px;padding:22px;max-width:420px;width:100%;box-shadow:0 10px 40px rgb(0 0 0/.3)}
+.pp h3{font-size:22px;margin:0 0 10px}
+.pp .msg{background:var(--gris);border-radius:8px;padding:10px 12px;font-size:14px;margin:0 0 14px;user-select:all;-webkit-user-select:all}
+.pp ol{margin:0 0 18px;padding-left:20px;font-size:15px;line-height:1.5}
+.pp .acts{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.pp .no{background:none;border:1px solid var(--ink);color:var(--ink);border-radius:999px;padding:10px 16px;font:inherit;cursor:pointer}
+.pp .mail{display:block;margin-top:14px;font-size:14px;color:var(--mute);text-align:right}
 </style>
-</head>
-<body>
-<style>
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
-.who{font-weight:600;color:var(--mute);margin:0 0 14px}
-.hero h1{font-size:clamp(36px,5.4vw,58px);font-weight:700}
-.hero p.lead{font-size:17px;max-width:46ch;margin:18px 0 22px;color:var(--mute)}
-.hero .ig{background:var(--acc);border-color:var(--acc);color:#fff}
-.trio{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;align-items:end}
-.trio img{width:100%;display:block;border-radius:4px;box-shadow:0 10px 30px rgb(0 0 0/.12)}
-.trio img:nth-child(2){transform:translateY(-22px)}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.trio img:nth-child(2){transform:none}}
-</style>
-<header class="band"><div class="wrap hero">
-  <div>
-    <p class="who">Antón Martínez · Vigo</p>
-    <h1>56 obras originales, listas para colgar</h1>
-    <p class="lead">Línea continua, retratos y abstractos de color en tinta, rotulador, pastel y carboncillo. Cada pieza es única. Si una te gusta, pulsa «Me interesa» y escríbeme por Instagram.</p>
-    <a class="btn ig" href="https://www.instagram.com/artisticnose/">Ver @artisticnose en Instagram</a>
-  </div>
-  <div class="trio" aria-hidden="true">
-    <img src="img/18_t.jpg" alt=""><img src="img/44_t.jpg" alt=""><img src="img/60_t.jpg" alt="">
-  </div>
-</div></header>
-<style>
-.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--line)}
-.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:10px}
-.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.bar .count{margin-inline-start:auto;color:var(--mute);font-size:14px}
-@media(max-width:600px){.bar{position:static}.bar .count{width:100%;margin:0}}
-</style>
-<nav class="bar band" style="padding-block:0" aria-label="Filtros"><div class="wrap">
-  <button id="f-all" data-f="all" aria-pressed="true">Todas</button>
-  <button id="f-linea" data-f="linea" aria-pressed="false">Línea negra</button>
-  <button id="f-color" data-f="color" aria-pressed="false">Color</button>
-  <button id="f-a3" data-f="a3" aria-pressed="false">A3</button>
-  <button id="f-peq" data-f="peq" aria-pressed="false">35×27</button>
-  <button id="f-serie" data-f="serie" aria-pressed="false">Series y parejas</button>
-  <span class="count" id="count"></span>
-</div></nav>
-<style>
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:clamp(16px,2.4vw,28px)}
-.card{display:flex;flex-direction:column;gap:10px}
-.card .ph{background:var(--card);border-radius:6px;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;padding:14px;cursor:zoom-in;border:0;width:100%}
-.card .ph img{max-width:100%;max-height:100%;display:block;box-shadow:0 4px 14px rgb(0 0 0/.12)}
-.card h3{font-size:19px;font-weight:700}
-.meta{color:var(--mute);font-size:14px;margin:0}
-.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.price{font:700 20px "Familjen Grotesk",Inter,sans-serif}
-.tag{font-size:13px;color:var(--acc);font-weight:600;margin:0}
-.want{border-color:var(--acc);color:var(--acc)}
-.want:hover{background:var(--acc);color:#fff}
-</style>
-<main class="band"><div class="wrap"><div class="grid" id="grid"></div></div></main>
-<style>
-footer{border-top:1px solid var(--line)}
-footer .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px;align-items:start}
-footer h2{font-size:clamp(26px,3.4vw,38px)}
-footer p{color:var(--mute);max-width:60ch}
-@media(max-width:700px){footer .wrap{grid-template-columns:1fr}}
-</style>
-<footer class="band"><div class="wrap">
-  <div>
-    <h2>¿Te interesa alguna?</h2>
-    <p>Escríbeme por Instagram con el número de la obra. Te cuento cómo verla en persona en Vigo, el marco o el envío. Los precios son de la obra sin marco, salvo las dos de yoga, que ya van enmarcadas.</p>
-  </div>
-  <div><a class="btn ig" style="background:var(--acc);border-color:var(--acc);color:#fff" href="https://ig.me/m/artisticnose">Escribir a @artisticnose</a></div>
-</div></footer>
 <link rel="stylesheet" href="js/photoswipe.css">
 <style>
 .pswp{--pswp-bg:#111}
@@ -101,9 +102,60 @@ footer p{color:var(--mute);max-width:60ch}
 .pswp__cap h3{font-size:18px;margin:0 0 2px}
 .pswp__cap .m{opacity:.8;font-size:13px}
 .pswp__cap .r{display:flex;gap:12px;align-items:center}
-.pswp__cap .pr{font-weight:700;font-size:18px}
-.pswp__cap .btn{background:var(--acc);border-color:var(--acc);color:#fff}
+.pswp__cap .pr{font-weight:600;font-size:18px}
 </style>
+</head>
+<body>
+<header class="pad"><div class="wrap top">
+  <a class="logo big" href="#">Antón Martínez</a>
+  <nav aria-label="Secciones"><a href="#obra">Obra</a><a href="#contacto">Contacto</a><a href="https://www.instagram.com/artisticnose/">Instagram</a></nav>
+</div></header>
+
+<section class="pad" aria-label="Portada"><div class="wrap panels">
+  <a class="panel" href="#obra" data-go="linea"><img src="img/18.jpg" alt=""><span class="big">Línea</span></a>
+  <a class="panel" href="#obra" data-go="color"><img src="img/03.jpg" alt=""><span class="big">Color</span></a>
+  <a class="panel" href="#obra" data-go="serie"><img src="img/73.jpg" alt=""><span class="big">Series</span></a>
+</div></section>
+
+<section class="pad"><div class="wrap intro">
+  <h1 class="kick big">Obra original<br>desde Vigo</h1>
+  <div>
+    <p>56 dibujos únicos y firmados, listos para colgar: línea continua, retratos y abstractos de color en tinta, rotulador, pastel y carboncillo.</p>
+    <p>Desde 90 €. Puedes verlos en persona en Vigo antes de decidir.</p>
+  </div>
+</div></section>
+
+<main id="obra" class="obra pad"><div class="wrap">
+  <div class="filtros" role="group" aria-label="Filtros">
+    <button data-f="all" aria-pressed="true">Todas</button>
+    <button data-f="linea" aria-pressed="false">Línea negra</button>
+    <button data-f="color" aria-pressed="false">Color</button>
+    <button data-f="a3" aria-pressed="false">A3</button>
+    <button data-f="peq" aria-pressed="false">35×27</button>
+    <button data-f="serie" aria-pressed="false">Series y parejas</button>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></main>
+
+<section id="contacto" class="pad"><div class="wrap contacto">
+  <h2 class="big">¿Te interesa alguna?</h2>
+  <p>Escríbeme con el número de la obra. Te cuento cómo verla en persona en Vigo, el marco o el envío. Los precios son de la obra sin marco, salvo las dos de yoga, que ya van enmarcadas.</p>
+  <a class="btn" href="https://ig.me/m/artisticnose">Escribir a @artisticnose</a>
+  <a class="alt" href="mailto:antonmartinez3d@gmail.com?subject=Obra%20de%20artisticnose">¿No usas Instagram? Escríbeme a antonmartinez3d@gmail.com</a>
+</div>
+<div class="pie"><img src="img/42_t.jpg" alt="" loading="lazy">© 2026 Antón Martínez · @artisticnose</div>
+</section>
+
+<div class="toast" id="toast" role="status"></div>
+<div class="pp" id="pp" role="dialog" aria-modal="true" aria-labelledby="pp-t"><div class="box">
+<h3 id="pp-t">Tu mensaje ya está copiado</h3>
+<p class="msg" id="pp-msg"></p>
+<ol><li>Pulsa «Abrir Instagram».</li><li>En el chat, mantén pulsado donde se escribe y elige «Pegar».</li><li>Dale a enviar. Te contesto yo.</li></ol>
+<div class="acts"><button class="no" id="pp-no" type="button">Cancelar</button><a class="btn" id="pp-go" href="https://ig.me/m/artisticnose" target="_blank" rel="noopener">Abrir Instagram</a></div>
+<a class="mail" id="pp-mail" href="mailto:antonmartinez3d@gmail.com">¿No usas Instagram? Envíalo por correo</a>
+</div></div>
+
 <script type="module">
 import PhotoSwipe from "./js/photoswipe.esm.min.js";
 window.pswpOpen = (items, index, capHtml) => {
@@ -115,39 +167,10 @@ window.pswpOpen = (items, index, capHtml) => {
   p.init();
 };
 </script>
-<style>
-dialog{border:0;padding:0;max-width:min(1100px,94vw);width:100%;background:var(--bg);color:var(--ink);border-radius:8px}
-dialog::backdrop{background:rgb(0 0 0/.7)}
-.lb{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;padding:20px}
-.lb .big{background:var(--card);display:flex;align-items:center;justify-content:center;padding:16px;border-radius:6px;max-height:80vh}
-.lb .big img{max-width:100%;max-height:74vh;display:block}
-.lb h3{font-size:28px;margin-bottom:8px}
-.lb .close{position:absolute;top:10px;right:10px;background:var(--bg)}
-@media(max-width:760px){.lb{grid-template-columns:1fr}}
-.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;font-size:15px;max-width:min(92vw,520px);opacity:0;pointer-events:none;transition:opacity .2s;z-index:200000}
-.toast.on{opacity:1}
-.pp{position:fixed;inset:0;background:rgb(0 0 0/.6);display:none;align-items:center;justify-content:center;z-index:300000;padding:16px}
-.pp.on{display:flex}
-.pp .box{background:var(--bg);color:var(--ink);border-radius:14px;padding:22px;max-width:420px;width:100%;box-shadow:0 10px 40px rgb(0 0 0/.3)}
-.pp h3{font-size:22px;margin:0 0 10px}
-.pp .msg{background:var(--card);border-radius:8px;padding:10px 12px;font-size:14px;margin:0 0 14px;user-select:all;-webkit-user-select:all}
-.pp ol{margin:0 0 18px;padding-left:20px;font-size:15px;line-height:1.5}
-.pp .acts{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
-#pp-go{background:var(--acc);border-color:var(--acc);color:#fff}
-.pp .no{background:none;border:1px solid var(--ink);color:var(--ink);border-radius:999px;padding:10px 16px;font:inherit;cursor:pointer}
-</style>
-<dialog id="lb" aria-label="Obra ampliada"><button class="close" id="lb-close" aria-label="Cerrar">Cerrar</button><div class="lb" id="lb-body"></div></dialog>
-<div class="toast" id="toast" role="status"></div>
-<div class="pp" id="pp" role="dialog" aria-modal="true" aria-labelledby="pp-t"><div class="box">
-<h3 id="pp-t">Tu mensaje ya está copiado</h3>
-<p class="msg" id="pp-msg"></p>
-<ol><li>Pulsa «Abrir Instagram».</li><li>En el chat, mantén pulsado donde se escribe y elige «Pegar».</li><li>Dale a enviar. Te contesto yo.</li></ol>
-<div class="acts"><button class="no" id="pp-no" type="button">Cancelar</button><a class="btn want" id="pp-go" href="https://ig.me/m/artisticnose" target="_blank" rel="noopener">Abrir Instagram</a></div>
-</div></div>
 <script>
 {
 const OBRAS = [{"n": 1, "t": "Rubia sobre fondo rojo", "p": 120, "f": "35×27", "k": "Rotulador, color", "c": "color", "s": "", "w": 1082, "h": 1400}, {"n": 2, "t": "Rostro en línea continua", "p": 90, "f": "35×27", "k": "Trazo negro grueso", "c": "linea", "s": "", "w": 1081, "h": 1400}, {"n": 3, "t": "Piezas de colores", "p": 120, "f": "35×27", "k": "Rotulador, color", "c": "color", "s": "", "w": 1069, "h": 1400}, {"n": 4, "t": "Dama con paraguas", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": "", "w": 1081, "h": 1400}, {"n": 9, "t": "Flor de tallo largo", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": "", "w": 1081, "h": 1400}, {"n": 10, "t": "Niño con globos", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": "Pareja con la 67", "w": 1081, "h": 1400}, {"n": 12, "t": "Coche clásico", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": "", "w": 1081, "h": 1400}, {"n": 13, "t": "Hombre abrazado", "p": 120, "f": "35×27", "k": "Carboncillo", "c": "linea", "s": "", "w": 1081, "h": 1400}, {"n": 14, "t": "Mujer con sombrero", "p": 120, "f": "35×27", "k": "Pastel", "c": "color", "s": "", "w": 1069, "h": 1400}, {"n": 15, "t": "Silueta de mujer I", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": "Tríptico de siluetas (15, 18, 21)", "w": 1081, "h": 1400}, {"n": 16, "t": "Rostro con bigote, trazo grueso", "p": 90, "f": "A3", "k": "Trazo negro grueso", "c": "linea", "s": "", "w": 990, "h": 1400}, {"n": 17, "t": "Rostro mitad realista", "p": 120, "f": "A3", "k": "Lápiz y tinta", "c": "linea", "s": "", "w": 990, "h": 1358}, {"n": 18, "t": "Silueta de mujer II", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": "Tríptico de siluetas (15, 18, 21)", "w": 1081, "h": 1400}, {"n": 19, "t": "Bodegón con sandía", "p": 120, "f": "35×27", "k": "Rotulador, color", "c": "color", "s": "", "w": 1081, "h": 1400}, {"n": 21, "t": "Silueta de mujer III", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": "Tríptico de siluetas (15, 18, 21)", "w": 1081, "h": 1400}, {"n": 22, "t": "Avioneta", "p": 120, "f": "35×27", "k": "Tinta y color", "c": "color", "s": "", "w": 1400, "h": 1081}, {"n": 24, "t": "Retrato con sombrero a color", "p": 90, "f": "35×27", "k": "Línea de color", "c": "color", "s": "", "w": 1081, "h": 1400}, {"n": 25, "t": "Caricatura de bigote", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": "", "w": 1081, "h": 1400}, {"n": 26, "t": "Guerrero con lanza", "p": 90, "f": "35×27", "k": "Tinta", "c": "linea", "s": "", "w": 1081, "h": 1400}, {"n": 27, "t": "Rostro entre manchas", "p": 90, "f": "35×27", "k": "Tinta", "c": "linea", "s": "", "w": 1081, "h": 1400}, {"n": 29, "t": "Hombre con gafas redondas", "p": 90, "f": "35×27", "k": "Tinta, línea", "c": "linea", "s": "", "w": 1081, "h": 1400}, {"n": 30, "t": "Figura con sombrero y sol rojo", "p": 120, "f": "35×27", "k": "Tinta y rojo", "c": "color", "s": "", "w": 1081, "h": 1400}, {"n": 31, "t": "Rostros dobles", "p": 90, "f": "A3", "k": "Trazo negro", "c": "linea", "s": "", "w": 990, "h": 1400}, {"n": 32, "t": "Flor en línea continua", "p": 90, "f": "A3", "k": "Trazo negro", "c": "linea", "s": "", "w": 990, "h": 1400}, {"n": 33, "t": "Curvas de color I", "p": 120, "f": "A3", "k": "Rotulador, color", "c": "color", "s": "", "w": 990, "h": 1394}, {"n": 34, "t": "Rostro cubista con sombrero", "p": 90, "f": "A3", "k": "Trazo negro", "c": "linea", "s": "", "w": 990, "h": 1394}, {"n": 35, "t": "Hombre con sombrero y cigarro", "p": 90, "f": "A3", "k": "Tinta, línea", "c": "linea", "s": "", "w": 990, "h": 1400}, {"n": 37, "t": "Bailarín con sombrero", "p": 90, "f": "A3", "k": "Tinta, línea", "c": "linea", "s": "", "w": 990, "h": 1400}, {"n": 38, "t": "Trompas surrealistas", "p": 120, "f": "A3", "k": "Lápiz", "c": "linea", "s": "", "w": 990, "h": 1358}, {"n": 39, "t": "Espalda de hombre", "p": 90, "f": "A3", "k": "Tinta, línea", "c": "linea", "s": "", "w": 990, "h": 1400}, {"n": 40, "t": "Silueta negra de perfil", "p": 90, "f": "A3", "k": "Tinta", "c": "linea", "s": "", "w": 990, "h": 1400}, {"n": 41, "t": "Rostro de pelo rizado", "p": 90, "f": "A3", "k": "Trazo negro", "c": "linea", "s": "", "w": 990, "h": 1400}, {"n": 42, "t": "Mujer caminando", "p": 90, "f": "A3", "k": "Tinta, línea", "c": "linea", "s": "", "w": 990, "h": 1400}, {"n": 43, "t": "Hombre de bigote sonriente", "p": 90, "f": "A3", "k": "Tinta, línea", "c": "linea", "s": "", "w": 990, "h": 1400}, {"n": 44, "t": "Botella y copa", "p": 120, "f": "A3", "k": "Rotulador, color", "c": "color", "s": "", "w": 990, "h": 1400}, {"n": 45, "t": "Figura bailando, línea gruesa", "p": 90, "f": "A3", "k": "Trazo negro", "c": "linea", "s": "", "w": 990, "h": 1400}, {"n": 46, "t": "Figura bailando con manchas de color", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": "", "w": 990, "h": 1377}, {"n": 47, "t": "Cuatro figuras en X", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": "", "w": 990, "h": 1378}, {"n": 49, "t": "Hombre con gorra fumando", "p": 90, "f": "A3", "k": "Tinta y lápiz", "c": "linea", "s": "", "w": 990, "h": 1358}, {"n": 50, "t": "Agujero negro surrealista", "p": 120, "f": "A3", "k": "Rotulador, color", "c": "color", "s": "", "w": 990, "h": 1400}, {"n": 51, "t": "Pareja con sombreros", "p": 90, "f": "A3", "k": "Tinta", "c": "linea", "s": "", "w": 990, "h": 1378}, {"n": 54, "t": "Señor con paraguas bajo la lluvia", "p": 90, "f": "A3", "k": "Tinta y carboncillo", "c": "linea", "s": "", "w": 990, "h": 1358}, {"n": 55, "t": "Figura saltando", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": "", "w": 990, "h": 1377}, {"n": 57, "t": "Rostro surrealista", "p": 90, "f": "A3", "k": "Tinta", "c": "linea", "s": "", "w": 990, "h": 1382}, {"n": 58, "t": "Señor con bastón y gorra", "p": 90, "f": "A3", "k": "Tinta", "c": "linea", "s": "", "w": 990, "h": 1383}, {"n": 59, "t": "Gafas y ojos", "p": 120, "f": "A3", "k": "Lápiz", "c": "linea", "s": "", "w": 990, "h": 1358}, {"n": 60, "t": "Formas de color III", "p": 120, "f": "A3", "k": "Rotulador, color", "c": "color", "s": "", "w": 990, "h": 1379}, {"n": 61, "t": "Rostro cubista a color", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": "", "w": 990, "h": 1400}, {"n": 63, "t": "Manos sobre fondo negro", "p": 120, "f": "A3", "k": "Carboncillo y tinta", "c": "linea", "s": "", "w": 780, "h": 1072}, {"n": 64, "t": "Franjas negras con grecas", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": "", "w": 792, "h": 1056}, {"n": 67, "t": "Niño con globos negros", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": "Pareja con la 10", "w": 876, "h": 1152}, {"n": 69, "t": "Ojo y ola azul", "p": 120, "f": "A3", "k": "Tinta y color", "c": "color", "s": "", "w": 936, "h": 1264}, {"n": 70, "t": "Vela", "p": 90, "f": "A3", "k": "Trazo negro grueso", "c": "linea", "s": "", "w": 791, "h": 1118}, {"n": 72, "t": "Rostro a pastel", "p": 120, "f": "35×27", "k": "Pastel", "c": "color", "s": "", "w": 888, "h": 1136}, {"n": 73, "t": "Yoga sentada", "p": 110, "f": "27×35, enmarcado", "k": "Cera negra, línea continua", "c": "linea", "s": "Pareja de yoga (73, 74): las dos por 200 €", "w": 1050, "h": 1400}, {"n": 74, "t": "Yoga de pie", "p": 110, "f": "27×35, enmarcado", "k": "Cera negra, línea continua", "c": "linea", "s": "Pareja de yoga (73, 74): las dos por 200 €", "w": 1050, "h": 1400}];
-const IG = "https://ig.me/m/artisticnose";
+const IG = "https://ig.me/m/artisticnose", MAIL = "antonmartinez3d@gmail.com";
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const num = n => String(n).padStart(2, "0");
 const eur = p => p + " €";
@@ -156,8 +179,8 @@ const match = (o, f) => f === "all" || (f === "linea" && o.c === "linea") || (f 
   (f === "a3" && o.f.startsWith("A3")) || (f === "peq" && !o.f.startsWith("A3")) || (f === "serie" && o.s);
 const card = o => `<article class="card">
   <button class="ph" data-open="${o.n}" aria-label="Ampliar ${esc(o.t)}"><img loading="lazy" src="img/${num(o.n)}_t.jpg" alt="${esc(o.t)}"></button>
-  <div><h3>${esc(o.t)}</h3><p class="meta">Nº ${o.n} · ${esc(o.f)} · ${esc(o.k)}</p>${o.s ? `<p class="tag">${esc(o.s)}</p>` : ""}</div>
-  <div class="row"><span class="price">${eur(o.p)}</span><a class="btn want" href="${IG}" data-want="${o.n}">Me interesa</a></div>
+  <div class="txt"><h3>${esc(o.t)}</h3><p class="meta">Nº ${o.n} · ${esc(o.f)} · ${esc(o.k)}</p>${o.s ? `<p class="tag">${esc(o.s)}</p>` : ""}
+  <div class="row"><span class="price">${eur(o.p)}</span><a class="want" href="${IG}" data-want="${o.n}">Me interesa →</a></div></div>
 </article>`;
 const grid = document.getElementById("grid"), count = document.getElementById("count");
 let filtro = "all";
@@ -166,45 +189,37 @@ function draw() {
   grid.innerHTML = vis.map(card).join("");
   count.textContent = vis.length + (vis.length === 1 ? " obra" : " obras");
 }
-document.querySelectorAll(".bar button").forEach(b => b.addEventListener("click", () => {
-  filtro = b.dataset.f; document.querySelectorAll(".bar button").forEach(x => x.setAttribute("aria-pressed", x === b)); draw();
-}));
-const toast = document.getElementById("toast"); let tt;
-function say(t) { toast.textContent = t; toast.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove("on"), 6000); }
-const pp = document.getElementById("pp"), ppT = document.getElementById("pp-t"), ppMsg = document.getElementById("pp-msg");
+function setFiltro(f) {
+  filtro = f; document.querySelectorAll(".filtros button").forEach(x => x.setAttribute("aria-pressed", x.dataset.f === f)); draw();
+}
+document.querySelectorAll(".filtros button").forEach(b => b.addEventListener("click", () => setFiltro(b.dataset.f)));
+document.querySelectorAll("[data-go]").forEach(a => a.addEventListener("click", () => setFiltro(a.dataset.go)));
+const pp = document.getElementById("pp"), ppT = document.getElementById("pp-t"), ppMsg = document.getElementById("pp-msg"), ppMail = document.getElementById("pp-mail");
 function want(n) {
   const o = OBRAS.find(x => x.n == n), t = msg(o);
   ppMsg.textContent = t.replace(/ €/g, "\u00a0€"); ppT.textContent = "Tu mensaje ya está copiado";
+  ppMail.href = `mailto:${MAIL}?subject=${encodeURIComponent("Obra nº " + o.n + " · " + o.t)}&body=${encodeURIComponent(t)}`;
   const fail = () => { ppT.textContent = "Copia este mensaje"; };
   try { navigator.clipboard.writeText(t).catch(fail); } catch (e) { fail(); }
   pp.classList.add("on");
 }
-document.getElementById("pp-no").addEventListener("click", () => pp.classList.remove("on"));
-document.getElementById("pp-go").addEventListener("click", () => setTimeout(() => pp.classList.remove("on"), 300));
-pp.addEventListener("click", e => { if (e.target === pp) pp.classList.remove("on"); });
-const lb = document.getElementById("lb"), lbBody = document.getElementById("lb-body");
+const close = () => pp.classList.remove("on");
+document.getElementById("pp-no").addEventListener("click", close);
+document.getElementById("pp-go").addEventListener("click", () => setTimeout(close, 300));
+ppMail.addEventListener("click", () => setTimeout(close, 300));
+pp.addEventListener("click", e => { if (e.target === pp) close(); });
 function open(n) {
-  const o = OBRAS.find(x => x.n == n);
-  if (window.pswpOpen) {
-    const vis = OBRAS.filter(x => match(x, filtro));
-    const items = vis.map(x => ({src: `img/${num(x.n)}.jpg`, msrc: `img/${num(x.n)}_t.jpg`, width: x.w, height: x.h, alt: x.t, o: x}));
-    window.pswpOpen(items, Math.max(0, vis.findIndex(x => x.n == o.n)), x => `<div><h3>${esc(x.t)}</h3><div class="m">Nº ${x.n} · ${esc(x.f)} · ${esc(x.k)}${x.s ? " · " + esc(x.s) : ""}</div></div>
-      <div class="r"><span class="pr">${eur(x.p)}</span><a class="btn want" href="${IG}" data-want="${x.n}">Me interesa</a></div>`);
-    return;
-  }
-  lbBody.innerHTML = `<div class="big"><img src="img/${num(o.n)}.jpg" alt="${esc(o.t)}"></div>
-  <div><p class="meta">Nº ${o.n}</p><h3>${esc(o.t)}</h3><p class="meta">${esc(o.f)} · ${esc(o.k)}</p>${o.s ? `<p class="tag">${esc(o.s)}</p>` : ""}
-  <p class="price" style="margin:18px 0">${eur(o.p)}</p><a class="btn want" href="${IG}" data-want="${o.n}">Me interesa</a>
-  <p class="meta" style="margin-top:14px">Al pulsar se copia un mensaje con el número de la obra para enviármelo por Instagram.</p></div>`;
-  try { lb.showModal(); } catch (e) { lb.setAttribute("open", ""); }
+  const vis = OBRAS.filter(x => match(x, filtro));
+  const items = vis.map(x => ({src: `img/${num(x.n)}.jpg`, msrc: `img/${num(x.n)}_t.jpg`, width: x.w, height: x.h, alt: x.t, o: x}));
+  const cap = x => `<div><h3>${esc(x.t)}</h3><div class="m">Nº ${x.n} · ${esc(x.f)} · ${esc(x.k)}${x.s ? " · " + esc(x.s) : ""}</div></div>
+    <div class="r"><span class="pr">${eur(x.p)}</span><a class="btn" href="${IG}" data-want="${x.n}">Me interesa</a></div>`;
+  if (window.pswpOpen) window.pswpOpen(items, Math.max(0, vis.findIndex(x => x.n == n)), cap);
+  else window.open(`img/${num(n)}.jpg`, "_blank");
 }
 document.addEventListener("click", e => {
-  const w = e.target.closest("[data-want]"); if (w) { e.preventDefault(); want(w.dataset.want); }
+  const w = e.target.closest("[data-want]"); if (w) { e.preventDefault(); want(w.dataset.want); return; }
   const p = e.target.closest("[data-open]"); if (p) open(p.dataset.open);
 });
-document.getElementById("lb-close").addEventListener("click", () => lb.close());
-lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
-addEventListener("claude:export", e => e.detail.setRows("#grid", OBRAS.map(o => ({"Nº": o.n, "Obra": o.t, "Tamaño": o.f, "Técnica": o.k, "Precio": eur(o.p), "Serie": o.s}))));
 draw();
 }
 </script>
