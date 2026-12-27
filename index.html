@@ -49,6 +49,27 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 @media(max-width:600px){.logo{font-size:21px;flex-direction:column;gap:0}.handle{font-size:12px}.top nav{gap:14px;font-size:14px}}
 @media(max-width:700px){.panels{grid-template-columns:1fr;height:auto;min-height:0}.panel{height:34vh;min-height:200px}}
 
+/* animación de la línea (trazo real de la lámina 18) */
+.draw{position:absolute;inset:0;width:100%;height:100%}
+.draw path{fill:none;stroke:#1c1919;stroke-width:5.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:trazo ease-in-out forwards}
+.anim img{opacity:0;animation:aparece .9s ease 2.94s forwards}
+.anim .draw{animation:desaparece .9s ease 3.24s forwards}
+.anim::after{background:rgb(0 0 0/0);animation:tinte .9s ease 3.04s forwards}
+.anim span{opacity:0;animation:aparece .8s ease 3.14s forwards}
+.panel:not(.anim) img{opacity:0;transform:translateY(14px);animation:sube 1s ease forwards}
+.panel:nth-child(2) img{animation-delay:.5s}.panel:nth-child(3) img{animation-delay:.9s}
+@keyframes trazo{to{stroke-dashoffset:0}}
+@keyframes aparece{to{opacity:1}}
+@keyframes desaparece{to{opacity:0}}
+@keyframes tinte{to{background:rgb(0 0 0/.42)}}
+@keyframes sube{to{opacity:1;transform:none}}
+.anim:hover::after{background:rgb(0 0 0/.25)!important}
+@media(max-width:700px){.anim{background:#f3f1ee}.anim img{object-fit:contain}}
+.walk{display:block;height:130px;width:auto;margin:0 auto 8px}
+.walk path{fill:none;stroke:#8f8b86;stroke-width:9;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.walk.on path{transition:stroke-dashoffset 3.2s ease-in-out;stroke-dashoffset:0}
+@media (prefers-reduced-motion:reduce){.draw{display:none}.anim img,.anim span,.panel img{opacity:1!important;transform:none!important}.anim::after{background:rgb(0 0 0/.42)!important}.walk path{stroke-dashoffset:0}}
+
 /* frase */
 .intro{padding-block:clamp(48px,8vw,110px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,4vw,64px);align-items:end}
 .intro .kick{font-size:clamp(40px,6vw,84px)}
@@ -114,7 +135,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 </div></header>
 
 <section class="pad" aria-label="Portada"><div class="wrap panels">
-  <a class="panel" href="#obra" data-go="linea"><img src="img/18.jpg" alt=""><span class="big">Línea</span></a>
+  <a class="panel anim" href="#obra" data-go="linea"><img src="img/hero18.jpg" alt=""><svg class="draw" viewBox="0 0 860 1115" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="860" height="1115" fill="#f3f1ee"/><path pathLength="1" d="M400 662 L416 650 L430 632 L431 628 L435 622 L438 602 L434 578 L430 566 L426 546 L422 536 L416 514 L413 508 L410 494 L406 484 L400 462 L395 450" style="animation-delay:0.35s;animation-duration:0.45s"/><path pathLength="1" d="M409 1022 L401 1020 L371 1008 L359 1001 L351 998 L335 988 L325 980 L314 968 L305 952 L302 942 L301 930 L302 928 L303 902 L307 886 L313 844 L319 816 L333 772 L352 728 L361 704 L363 702 L372 676 L375 660 L378 654 L380 634 L380 626 L377 614 L339 540 L326 508 L324 498 L323 476 L317 444 L312 392 L316 374 L323 362 L323 360 L330 350 L346 335 L362 330 L414 329 L446 323 L484 310 L486 308 L500 302 L508 296 L518 286 L521 274 L521 264 L517 254 L513 250 L505 248 L493 249 L469 257 L451 261 L435 259 L429 256 L423 250 L418 228 L415 222 L405 216 L404 214 L405 204 L417 184 L420 170 L419 152 L421 134 L424 122 L428 116 L431 108 L439 98 L453 90 L471 85 L477 85 L487 81" style="animation-delay:0.80s;animation-duration:2.04s"/></svg><script>matchMedia("(max-width:700px)").matches&&document.currentScript.previousElementSibling.setAttribute("preserveAspectRatio","xMidYMid meet")</script><span class="big">Línea</span></a>
   <a class="panel" href="#obra" data-go="color"><img src="img/03.jpg" alt=""><span class="big">Color</span></a>
   <a class="panel" href="#obra" data-go="serie"><img src="img/67.jpg" alt=""><span class="big">Series</span></a>
 </div></section>
@@ -146,7 +167,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
   <a class="btn" href="https://ig.me/m/artisticnose">Escribir a @artisticnose</a>
   <a class="alt" href="mailto:antonmartinez3d@gmail.com?subject=Obra%20de%20artisticnose">¿No usas Instagram? Escríbeme a antonmartinez3d@gmail.com</a>
 </div>
-<div class="pie"><img src="img/42_t.jpg" alt="" loading="lazy">© 2026 Antón Martínez · @artisticnose</div>
+<div class="pie"><svg class="walk" viewBox="0 0 790 1117" aria-hidden="true"><path pathLength="1" d="M536 948 L534 952 L536 958 L548 956 L578 930 L620 888 L628 882 L630 878 L630 872 L607 849 L573 826 L553 810 L537 794 L513 762 L475 698 L460 678 L452 672 L450 673 L443 685 L429 703 L421 717 L383 769 L364 801 L346 825 L318 873 L297 905 L286 919 L262 943 L228 972 L210 983 L202 983 L148 941 L106 918 L92 912 L89 908 L87 900 L87 890 L91 878 L97 874 L105 875 L111 878 L140 898 L130 890 L120 885 L106 875 L98 874 L92 877 L87 889 L88 905 L93 913 L113 922 L151 943 L185 971 L191 974 L199 982 L209 983 L225 974 L241 962 L261 944 L287 918 L302 898 L343 830 L366 798 L385 766 L405 740 L452 671 L452 669 L457 664 L469 642 L475 626 L475 612 L470 594 L461 572 L458 558 L456 536 L456 472 L460 414 L459 402 L461 366 L460 336 L456 320 L445 298 L426 272 L420 260 L415 246 L415 238 L425 240 L443 252 L459 268 L477 290 L487 310 L504 358 L510 386 L518 402 L520 403 L524 400 L531 386 L541 372 L555 358 L575 345 L556 357 L542 371 L533 383 L523 401 L516 400 L510 386 L504 358 L487 310 L477 290 L471 282 L443 252 L427 241 L415 238 L405 232 L391 246 L375 254 L356 258 L370 256 L394 244 L405 231 L412 213 L421 197 L424 175 L424 163 L420 139 L410 123 L393 105 L385 101 L353 95 L337 96 L293 110 L263 126 L253 134 L248 142 L248 148 L251 156 L259 164 L273 170 L289 174 L317 177 L373 179 L417 184 L423 187 L437 188 L453 192 L469 202 L477 210 L499 248 L524 278 L566 315 L588 329 L592 335 L589 330 L565 314 L523 277 L501 251 L482 217 L476 209 L468 201 L454 192 L432 187 L422 187 L422 185 L418 184 L408 184 L394 181 L318 177 L284 173 L270 169 L258 163 L249 153 L249 139 L260 128 L296 109 L330 98 L346 95 L370 98 L390 103 L404 116 L419 136 L424 164 L422 192 L420 200 L406 226 L405 232 L415 238 L415 246 L420 260 L426 272 L445 298 L456 320 L460 336 L461 366 L459 402 L460 414 L456 472 L456 536 L458 558 L461 572 L474 606 L475 626 L463 654 L453 668 L447 664 L439 650 L429 638 L402 596 L394 586 L375 550 L370 536 L363 510 L358 472 L356 444 L357 390 L337 390 L331 387 L325 379 L329 361 L340 341 L346 325 L352 299 L350 293 L339 275 L337 267 L340 264 L340 258 L326 244 L318 228 L313 202 L309 200 L307 194 L310 186 L311 176 L317 175 L323 153"/></svg>© 2026 Antón Martínez · @artisticnose</div>
 </section>
 
 <div class="toast" id="toast" role="status"></div>
@@ -223,6 +244,8 @@ document.addEventListener("click", e => {
   const p = e.target.closest("[data-open]"); if (p) open(p.dataset.open);
 });
 draw();
+const walk = document.querySelector(".walk");
+if (walk) { if ("IntersectionObserver" in window) { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { walk.classList.add("on"); io.disconnect(); } }, {threshold: .6}); io.observe(walk); } else walk.classList.add("on"); }
 }
 </script>
 </body>
