@@ -3,14 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Antón Martínez · Cuadros originales en Vigo (@artisticnose)</title>
+<title>Antón Martínez · Dibujos de línea continua y cuadros originales en Vigo (@artisticnose)</title>
 <meta name="claude:search" content="Web de un dibujante con su catálogo de obra original: portada con tres paneles altos y palabras grandes (Línea, Color, Series), y debajo una galería blanca de dibujos con título, tamaño, técnica y precio. Al pulsar una obra se abre a pantalla completa con zoom, y un botón permite pedir información. Parece la web de un artista o de una galería pequeña.">
-<meta name="description" content="Dibujos de línea continua y abstractos de color, originales y firmados, de Antón Martínez (@artisticnose), dibujante de Vigo. Desde 90 €. Entrega en mano en Vigo.">
+<meta name="description" content="Antón Martínez (@artisticnose), dibujante de Vigo: 54 dibujos originales y firmados de línea continua, siluetas, retratos y abstractos de color. Desde 90 €. Puedes verlos en persona en Vigo.">
 <meta property="og:title" content="Antón Martínez · Cuadros originales en Vigo">
 <meta property="og:description" content="Obra original disponible: línea continua y abstractos de color. Desde 90 €.">
 <meta property="og:image" content="https://artisticnose.github.io/img/18.jpg">
 <meta property="og:url" content="https://artisticnose.github.io/">
 <meta name="google" content="notranslate">
+<link rel="canonical" href="https://artisticnose.github.io/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Antón Martínez", "alternateName": "artisticnose", "jobTitle": "Dibujante", "url": "https://artisticnose.github.io/", "image": "https://artisticnose.github.io/img/hero18.jpg", "sameAs": ["https://www.instagram.com/artisticnose/"], "address": {"@type": "PostalAddress", "addressLocality": "Vigo", "addressRegion": "Galicia", "addressCountry": "ES"}, "knowsAbout": ["dibujo de línea continua", "arte abstracto", "ilustración"]}</script>
 <link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Anton;src:url(fonts/anton-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -98,6 +100,19 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .card .want{color:var(--acc);font-weight:600;text-decoration:none;font-size:14px}
 .card .want:hover{text-decoration:underline;text-underline-offset:4px}
 
+/* sobre mí */
+.sobre{padding-block:clamp(56px,9vw,120px);display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.sobre video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#fff;display:block;box-shadow:0 6px 22px rgb(0 0 0/.10)}
+.sobre h2{font-size:clamp(46px,7vw,100px);margin-bottom:28px}
+.sobre .quote{font-size:clamp(19px,1.8vw,23px);line-height:1.55;margin:0 0 10px;max-width:60ch}
+.sobre .firma{color:var(--mute);margin:0 0 36px}
+.sobre .bio p{margin:0 0 14px;max-width:62ch;color:#2b2a28}
+.sobre .rec{display:flex;flex-wrap:wrap;gap:6px 18px;margin:22px 0 30px;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.sobre .rec b{color:var(--ink);font-weight:600}
+.sobre .btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn.ghost{background:none;color:var(--ink);border-color:var(--ink)}
+@media(max-width:760px){.sobre{grid-template-columns:1fr}.sobre video{max-width:300px;margin-inline:auto}}
+
 /* contacto */
 .contacto{padding-block:clamp(56px,9vw,120px);text-align:center}
 .contacto h2{font-size:clamp(46px,8vw,120px)}
@@ -131,7 +146,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 <body>
 <header class="pad"><div class="wrap top">
   <a class="logo" href="#"><span class="big">Antón Martínez</span><span class="handle">@artisticnose</span></a>
-  <nav aria-label="Secciones"><a href="#obra">Obra</a><a href="#contacto">Contacto</a><a href="https://www.instagram.com/artisticnose/">Instagram</a></nav>
+  <nav aria-label="Secciones"><a href="#obra">Obra</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a><a href="https://www.instagram.com/artisticnose/">Instagram</a></nav>
 </div></header>
 
 <section class="pad" aria-label="Portada"><div class="wrap panels">
@@ -156,10 +171,296 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
     <button data-f="a3" aria-pressed="false">A3</button>
     <button data-f="peq" aria-pressed="false">35×27</button>
     <button data-f="serie" aria-pressed="false">Series y parejas</button>
-    <span class="count" id="count"></span>
+    <span class="count" id="count">54 obras</span>
   </div>
-  <div class="grid" id="grid"></div>
+  <div class="grid" id="grid">
+<article class="card">
+  <button class="ph" data-open="1" aria-label="Ampliar Rubia sobre fondo rojo"><img loading="lazy" src="img/01_t.jpg" alt="Rubia sobre fondo rojo: dibujo original de Antón Martínez, rotulador, color, 35×27"></button>
+  <div class="txt"><h3>Rubia sobre fondo rojo</h3><p class="meta">Nº 1 · 35×27 · Rotulador, color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="1">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="2" aria-label="Ampliar Rostro en línea continua"><img loading="lazy" src="img/02_t.jpg" alt="Rostro en línea continua: dibujo original de Antón Martínez, trazo negro grueso, 35×27"></button>
+  <div class="txt"><h3>Rostro en línea continua</h3><p class="meta">Nº 2 · 35×27 · Trazo negro grueso</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="2">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="3" aria-label="Ampliar Piezas de colores"><img loading="lazy" src="img/03_t.jpg" alt="Piezas de colores: dibujo original de Antón Martínez, rotulador, color, 35×27"></button>
+  <div class="txt"><h3>Piezas de colores</h3><p class="meta">Nº 3 · 35×27 · Rotulador, color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="3">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="4" aria-label="Ampliar Dama con paraguas"><img loading="lazy" src="img/04_t.jpg" alt="Dama con paraguas: dibujo original de Antón Martínez, tinta, línea, 35×27"></button>
+  <div class="txt"><h3>Dama con paraguas</h3><p class="meta">Nº 4 · 35×27 · Tinta, línea</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="4">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="9" aria-label="Ampliar Flor de tallo largo"><img loading="lazy" src="img/09_t.jpg" alt="Flor de tallo largo: dibujo original de Antón Martínez, tinta, línea, 35×27"></button>
+  <div class="txt"><h3>Flor de tallo largo</h3><p class="meta">Nº 9 · 35×27 · Tinta, línea</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="9">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="10" aria-label="Ampliar Niño con globos"><img loading="lazy" src="img/10_t.jpg" alt="Niño con globos: dibujo original de Antón Martínez, tinta, línea, 35×27"></button>
+  <div class="txt"><h3>Niño con globos</h3><p class="meta">Nº 10 · 35×27 · Tinta, línea</p><p class="tag">Pareja con la 67</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="10">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="12" aria-label="Ampliar Coche clásico"><img loading="lazy" src="img/12_t.jpg" alt="Coche clásico: dibujo original de Antón Martínez, tinta, línea, 35×27"></button>
+  <div class="txt"><h3>Coche clásico</h3><p class="meta">Nº 12 · 35×27 · Tinta, línea</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="12">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="13" aria-label="Ampliar Hombre abrazado"><img loading="lazy" src="img/13_t.jpg" alt="Hombre abrazado: dibujo original de Antón Martínez, carboncillo, 35×27"></button>
+  <div class="txt"><h3>Hombre abrazado</h3><p class="meta">Nº 13 · 35×27 · Carboncillo</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="13">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="14" aria-label="Ampliar Mujer con sombrero"><img loading="lazy" src="img/14_t.jpg" alt="Mujer con sombrero: dibujo original de Antón Martínez, pastel, 35×27"></button>
+  <div class="txt"><h3>Mujer con sombrero</h3><p class="meta">Nº 14 · 35×27 · Pastel</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="14">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="15" aria-label="Ampliar Silueta de mujer I"><img loading="lazy" src="img/15_t.jpg" alt="Silueta de mujer I: dibujo original de Antón Martínez, tinta, línea, 35×27"></button>
+  <div class="txt"><h3>Silueta de mujer I</h3><p class="meta">Nº 15 · 35×27 · Tinta, línea</p><p class="tag">Tríptico de siluetas (15, 18, 21)</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="15">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="16" aria-label="Ampliar Rostro con bigote, trazo grueso"><img loading="lazy" src="img/16_t.jpg" alt="Rostro con bigote, trazo grueso: dibujo original de Antón Martínez, trazo negro grueso, A3"></button>
+  <div class="txt"><h3>Rostro con bigote, trazo grueso</h3><p class="meta">Nº 16 · A3 · Trazo negro grueso</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="16">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="17" aria-label="Ampliar Rostro mitad realista"><img loading="lazy" src="img/17_t.jpg" alt="Rostro mitad realista: dibujo original de Antón Martínez, lápiz y tinta, A3"></button>
+  <div class="txt"><h3>Rostro mitad realista</h3><p class="meta">Nº 17 · A3 · Lápiz y tinta</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="17">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="18" aria-label="Ampliar Silueta de mujer II"><img loading="lazy" src="img/18_t.jpg" alt="Silueta de mujer II: dibujo original de Antón Martínez, tinta, línea, 35×27"></button>
+  <div class="txt"><h3>Silueta de mujer II</h3><p class="meta">Nº 18 · 35×27 · Tinta, línea</p><p class="tag">Tríptico de siluetas (15, 18, 21)</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="18">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="19" aria-label="Ampliar Bodegón con sandía"><img loading="lazy" src="img/19_t.jpg" alt="Bodegón con sandía: dibujo original de Antón Martínez, rotulador, color, 35×27"></button>
+  <div class="txt"><h3>Bodegón con sandía</h3><p class="meta">Nº 19 · 35×27 · Rotulador, color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="19">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="21" aria-label="Ampliar Silueta de mujer III"><img loading="lazy" src="img/21_t.jpg" alt="Silueta de mujer III: dibujo original de Antón Martínez, tinta, línea, 35×27"></button>
+  <div class="txt"><h3>Silueta de mujer III</h3><p class="meta">Nº 21 · 35×27 · Tinta, línea</p><p class="tag">Tríptico de siluetas (15, 18, 21)</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="21">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="22" aria-label="Ampliar Avioneta"><img loading="lazy" src="img/22_t.jpg" alt="Avioneta: dibujo original de Antón Martínez, tinta y color, 35×27"></button>
+  <div class="txt"><h3>Avioneta</h3><p class="meta">Nº 22 · 35×27 · Tinta y color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="22">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="24" aria-label="Ampliar Retrato con sombrero a color"><img loading="lazy" src="img/24_t.jpg" alt="Retrato con sombrero a color: dibujo original de Antón Martínez, línea de color, 35×27"></button>
+  <div class="txt"><h3>Retrato con sombrero a color</h3><p class="meta">Nº 24 · 35×27 · Línea de color</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="24">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="25" aria-label="Ampliar Caricatura de bigote"><img loading="lazy" src="img/25_t.jpg" alt="Caricatura de bigote: dibujo original de Antón Martínez, tinta, línea, 35×27"></button>
+  <div class="txt"><h3>Caricatura de bigote</h3><p class="meta">Nº 25 · 35×27 · Tinta, línea</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="25">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="26" aria-label="Ampliar Guerrero con lanza"><img loading="lazy" src="img/26_t.jpg" alt="Guerrero con lanza: dibujo original de Antón Martínez, tinta, 35×27"></button>
+  <div class="txt"><h3>Guerrero con lanza</h3><p class="meta">Nº 26 · 35×27 · Tinta</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="26">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="27" aria-label="Ampliar Rostro entre manchas"><img loading="lazy" src="img/27_t.jpg" alt="Rostro entre manchas: dibujo original de Antón Martínez, tinta, 35×27"></button>
+  <div class="txt"><h3>Rostro entre manchas</h3><p class="meta">Nº 27 · 35×27 · Tinta</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="27">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="29" aria-label="Ampliar Hombre con gafas redondas"><img loading="lazy" src="img/29_t.jpg" alt="Hombre con gafas redondas: dibujo original de Antón Martínez, tinta, línea, 35×27"></button>
+  <div class="txt"><h3>Hombre con gafas redondas</h3><p class="meta">Nº 29 · 35×27 · Tinta, línea</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="29">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="30" aria-label="Ampliar Figura con sombrero y sol rojo"><img loading="lazy" src="img/30_t.jpg" alt="Figura con sombrero y sol rojo: dibujo original de Antón Martínez, tinta y rojo, 35×27"></button>
+  <div class="txt"><h3>Figura con sombrero y sol rojo</h3><p class="meta">Nº 30 · 35×27 · Tinta y rojo</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="30">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="31" aria-label="Ampliar Rostros dobles"><img loading="lazy" src="img/31_t.jpg" alt="Rostros dobles: dibujo original de Antón Martínez, trazo negro, A3"></button>
+  <div class="txt"><h3>Rostros dobles</h3><p class="meta">Nº 31 · A3 · Trazo negro</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="31">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="32" aria-label="Ampliar Flor en línea continua"><img loading="lazy" src="img/32_t.jpg" alt="Flor en línea continua: dibujo original de Antón Martínez, trazo negro, A3"></button>
+  <div class="txt"><h3>Flor en línea continua</h3><p class="meta">Nº 32 · A3 · Trazo negro</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="32">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="33" aria-label="Ampliar Curvas de color I"><img loading="lazy" src="img/33_t.jpg" alt="Curvas de color I: dibujo original de Antón Martínez, rotulador, color, A3"></button>
+  <div class="txt"><h3>Curvas de color I</h3><p class="meta">Nº 33 · A3 · Rotulador, color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="33">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="34" aria-label="Ampliar Rostro cubista con sombrero"><img loading="lazy" src="img/34_t.jpg" alt="Rostro cubista con sombrero: dibujo original de Antón Martínez, trazo negro, A3"></button>
+  <div class="txt"><h3>Rostro cubista con sombrero</h3><p class="meta">Nº 34 · A3 · Trazo negro</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="34">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="35" aria-label="Ampliar Hombre con sombrero y cigarro"><img loading="lazy" src="img/35_t.jpg" alt="Hombre con sombrero y cigarro: dibujo original de Antón Martínez, tinta, línea, A3"></button>
+  <div class="txt"><h3>Hombre con sombrero y cigarro</h3><p class="meta">Nº 35 · A3 · Tinta, línea</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="35">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="37" aria-label="Ampliar Bailarín con sombrero"><img loading="lazy" src="img/37_t.jpg" alt="Bailarín con sombrero: dibujo original de Antón Martínez, tinta, línea, A3"></button>
+  <div class="txt"><h3>Bailarín con sombrero</h3><p class="meta">Nº 37 · A3 · Tinta, línea</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="37">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="38" aria-label="Ampliar Trompas surrealistas"><img loading="lazy" src="img/38_t.jpg" alt="Trompas surrealistas: dibujo original de Antón Martínez, lápiz, A3"></button>
+  <div class="txt"><h3>Trompas surrealistas</h3><p class="meta">Nº 38 · A3 · Lápiz</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="38">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="39" aria-label="Ampliar Espalda de hombre"><img loading="lazy" src="img/39_t.jpg" alt="Espalda de hombre: dibujo original de Antón Martínez, tinta, línea, A3"></button>
+  <div class="txt"><h3>Espalda de hombre</h3><p class="meta">Nº 39 · A3 · Tinta, línea</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="39">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="40" aria-label="Ampliar Silueta negra de perfil"><img loading="lazy" src="img/40_t.jpg" alt="Silueta negra de perfil: dibujo original de Antón Martínez, tinta, A3"></button>
+  <div class="txt"><h3>Silueta negra de perfil</h3><p class="meta">Nº 40 · A3 · Tinta</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="40">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="41" aria-label="Ampliar Rostro de pelo rizado"><img loading="lazy" src="img/41_t.jpg" alt="Rostro de pelo rizado: dibujo original de Antón Martínez, trazo negro, A3"></button>
+  <div class="txt"><h3>Rostro de pelo rizado</h3><p class="meta">Nº 41 · A3 · Trazo negro</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="41">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="42" aria-label="Ampliar Mujer caminando"><img loading="lazy" src="img/42_t.jpg" alt="Mujer caminando: dibujo original de Antón Martínez, tinta, línea, A3"></button>
+  <div class="txt"><h3>Mujer caminando</h3><p class="meta">Nº 42 · A3 · Tinta, línea</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="42">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="43" aria-label="Ampliar Hombre de bigote sonriente"><img loading="lazy" src="img/43_t.jpg" alt="Hombre de bigote sonriente: dibujo original de Antón Martínez, tinta, línea, A3"></button>
+  <div class="txt"><h3>Hombre de bigote sonriente</h3><p class="meta">Nº 43 · A3 · Tinta, línea</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="43">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="44" aria-label="Ampliar Botella y copa"><img loading="lazy" src="img/44_t.jpg" alt="Botella y copa: dibujo original de Antón Martínez, rotulador, color, A3"></button>
+  <div class="txt"><h3>Botella y copa</h3><p class="meta">Nº 44 · A3 · Rotulador, color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="44">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="45" aria-label="Ampliar Figura bailando, línea gruesa"><img loading="lazy" src="img/45_t.jpg" alt="Figura bailando, línea gruesa: dibujo original de Antón Martínez, trazo negro, A3"></button>
+  <div class="txt"><h3>Figura bailando, línea gruesa</h3><p class="meta">Nº 45 · A3 · Trazo negro</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="45">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="46" aria-label="Ampliar Figura bailando con manchas de color"><img loading="lazy" src="img/46_t.jpg" alt="Figura bailando con manchas de color: dibujo original de Antón Martínez, tinta y color, A3"></button>
+  <div class="txt"><h3>Figura bailando con manchas de color</h3><p class="meta">Nº 46 · A3 · Tinta y color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="46">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="47" aria-label="Ampliar Cuatro figuras en X"><img loading="lazy" src="img/47_t.jpg" alt="Cuatro figuras en X: dibujo original de Antón Martínez, tinta y color, A3"></button>
+  <div class="txt"><h3>Cuatro figuras en X</h3><p class="meta">Nº 47 · A3 · Tinta y color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="47">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="49" aria-label="Ampliar Hombre con gorra fumando"><img loading="lazy" src="img/49_t.jpg" alt="Hombre con gorra fumando: dibujo original de Antón Martínez, tinta y lápiz, A3"></button>
+  <div class="txt"><h3>Hombre con gorra fumando</h3><p class="meta">Nº 49 · A3 · Tinta y lápiz</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="49">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="50" aria-label="Ampliar Agujero negro surrealista"><img loading="lazy" src="img/50_t.jpg" alt="Agujero negro surrealista: dibujo original de Antón Martínez, rotulador, color, A3"></button>
+  <div class="txt"><h3>Agujero negro surrealista</h3><p class="meta">Nº 50 · A3 · Rotulador, color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="50">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="51" aria-label="Ampliar Pareja con sombreros"><img loading="lazy" src="img/51_t.jpg" alt="Pareja con sombreros: dibujo original de Antón Martínez, tinta, A3"></button>
+  <div class="txt"><h3>Pareja con sombreros</h3><p class="meta">Nº 51 · A3 · Tinta</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="51">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="54" aria-label="Ampliar Señor con paraguas bajo la lluvia"><img loading="lazy" src="img/54_t.jpg" alt="Señor con paraguas bajo la lluvia: dibujo original de Antón Martínez, tinta y carboncillo, A3"></button>
+  <div class="txt"><h3>Señor con paraguas bajo la lluvia</h3><p class="meta">Nº 54 · A3 · Tinta y carboncillo</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="54">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="55" aria-label="Ampliar Figura saltando"><img loading="lazy" src="img/55_t.jpg" alt="Figura saltando: dibujo original de Antón Martínez, tinta y color, A3"></button>
+  <div class="txt"><h3>Figura saltando</h3><p class="meta">Nº 55 · A3 · Tinta y color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="55">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="57" aria-label="Ampliar Rostro surrealista"><img loading="lazy" src="img/57_t.jpg" alt="Rostro surrealista: dibujo original de Antón Martínez, tinta, A3"></button>
+  <div class="txt"><h3>Rostro surrealista</h3><p class="meta">Nº 57 · A3 · Tinta</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="57">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="58" aria-label="Ampliar Señor con bastón y gorra"><img loading="lazy" src="img/58_t.jpg" alt="Señor con bastón y gorra: dibujo original de Antón Martínez, tinta, A3"></button>
+  <div class="txt"><h3>Señor con bastón y gorra</h3><p class="meta">Nº 58 · A3 · Tinta</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="58">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="59" aria-label="Ampliar Gafas y ojos"><img loading="lazy" src="img/59_t.jpg" alt="Gafas y ojos: dibujo original de Antón Martínez, lápiz, A3"></button>
+  <div class="txt"><h3>Gafas y ojos</h3><p class="meta">Nº 59 · A3 · Lápiz</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="59">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="60" aria-label="Ampliar Formas de color III"><img loading="lazy" src="img/60_t.jpg" alt="Formas de color III: dibujo original de Antón Martínez, rotulador, color, A3"></button>
+  <div class="txt"><h3>Formas de color III</h3><p class="meta">Nº 60 · A3 · Rotulador, color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="60">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="61" aria-label="Ampliar Rostro cubista a color"><img loading="lazy" src="img/61_t.jpg" alt="Rostro cubista a color: dibujo original de Antón Martínez, tinta y color, A3"></button>
+  <div class="txt"><h3>Rostro cubista a color</h3><p class="meta">Nº 61 · A3 · Tinta y color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="61">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="63" aria-label="Ampliar Manos sobre fondo negro"><img loading="lazy" src="img/63_t.jpg" alt="Manos sobre fondo negro: dibujo original de Antón Martínez, carboncillo y tinta, A3"></button>
+  <div class="txt"><h3>Manos sobre fondo negro</h3><p class="meta">Nº 63 · A3 · Carboncillo y tinta</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="63">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="64" aria-label="Ampliar Franjas negras con grecas"><img loading="lazy" src="img/64_t.jpg" alt="Franjas negras con grecas: dibujo original de Antón Martínez, tinta y color, A3"></button>
+  <div class="txt"><h3>Franjas negras con grecas</h3><p class="meta">Nº 64 · A3 · Tinta y color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="64">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="67" aria-label="Ampliar Niño con globos negros"><img loading="lazy" src="img/67_t.jpg" alt="Niño con globos negros: dibujo original de Antón Martínez, tinta y color, A3"></button>
+  <div class="txt"><h3>Niño con globos negros</h3><p class="meta">Nº 67 · A3 · Tinta y color</p><p class="tag">Pareja con la 10</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="67">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="69" aria-label="Ampliar Luna jazzera"><img loading="lazy" src="img/69_t.jpg" alt="Luna jazzera: dibujo original de Antón Martínez, tinta y color, A3"></button>
+  <div class="txt"><h3>Luna jazzera</h3><p class="meta">Nº 69 · A3 · Tinta y color</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="69">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="70" aria-label="Ampliar Vela"><img loading="lazy" src="img/70_t.jpg" alt="Vela: dibujo original de Antón Martínez, trazo negro grueso, A3"></button>
+  <div class="txt"><h3>Vela</h3><p class="meta">Nº 70 · A3 · Trazo negro grueso</p>
+  <div class="row"><span class="price">90 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="70">Me interesa →</a></div></div>
+</article>
+<article class="card">
+  <button class="ph" data-open="72" aria-label="Ampliar Rostro a pastel"><img loading="lazy" src="img/72_t.jpg" alt="Rostro a pastel: dibujo original de Antón Martínez, pastel, 35×27"></button>
+  <div class="txt"><h3>Rostro a pastel</h3><p class="meta">Nº 72 · 35×27 · Pastel</p>
+  <div class="row"><span class="price">120 €</span><a class="want" href="https://ig.me/m/artisticnose" data-want="72">Me interesa →</a></div></div>
+</article>
+</div>
 </div></main>
+
+<section id="sobre-mi" class="pad"><div class="wrap sobre">
+  <video src="video/siluetas.mp4" poster="video/siluetas.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Tres siluetas de mujer dibujándose con una línea continua"></video>
+  <div>
+    <h2 class="big">Sobre mí</h2>
+    <p class="quote">«Empecé pintando de forma realista. Al experimentar con la abstracción y las líneas difusas, y con Picasso en la cabeza, encontré un punto entre las dos: rostros, figuras y escenas surrealistas resueltos con una línea continua. Me interesa contar mucho con muy poco: un perfil, un gesto, un cuerpo en movimiento.»</p>
+    <p class="firma">Antón Martínez</p>
+    <div class="bio">
+      <p>Antón Martínez (Vigo, 1995) es dibujante. Se formó en preimpresión digital en el IES Príncipe Felipe de Pontevedra (2012–2014) y en animación 2D y 3D, videojuegos y entornos interactivos en la Escuela de Imagen y Sonido de Vigo (2015–2017). En Madrid cursó un máster de modelado 3D con Maya en Lightbox Academy (2018–2019) y, más tarde, un máster de esculpido digital con ZBrush en CICE (2021).</p>
+      <p>Tras pasar por la pintura realista, su obra gira hoy en torno a la línea continua: rostros, figuras y escenas surrealistas de un solo trazo, junto a abstractos de color con contorno negro. Trabaja en papel y lienzo. Entre sus referencias están Picasso, Miró y el graffiti de Suso33.</p>
+    </div>
+    <ul class="rec"><li><b>Vigo</b> 1995</li><li><b>Pontevedra</b></li><li><b>Madrid</b></li><li><b>Oviedo</b></li><li><b>Dublín</b></li><li><b>Vigo</b> hoy</li></ul>
+    <div class="btns"><a class="btn" href="dossier-anton-martinez.pdf" target="_blank" rel="noopener">Descargar dossier (PDF)</a><a class="btn ghost" href="https://www.instagram.com/artisticnose/">Ver Instagram</a></div>
+  </div>
+</div></section>
 
 <section id="contacto" class="pad"><div class="wrap contacto">
   <h2 class="big">¿Te interesa alguna?</h2>
@@ -201,7 +502,7 @@ const msg = o => `Hola Antón, me interesa la obra nº ${o.n}, «${o.t}» (${o.f
 const match = (o, f) => f === "all" || (f === "linea" && o.c === "linea") || (f === "color" && o.c === "color") ||
   (f === "a3" && o.f.startsWith("A3")) || (f === "peq" && !o.f.startsWith("A3")) || (f === "serie" && o.s);
 const card = o => `<article class="card">
-  <button class="ph" data-open="${o.n}" aria-label="Ampliar ${esc(o.t)}"><img loading="lazy" src="img/${num(o.n)}_t.jpg" alt="${esc(o.t)}"></button>
+  <button class="ph" data-open="${o.n}" aria-label="Ampliar ${esc(o.t)}"><img loading="lazy" src="img/${num(o.n)}_t.jpg" alt="${esc(o.t)}: dibujo original de Antón Martínez, ${esc(o.k.toLowerCase())}, ${esc(o.f)}"></button>
   <div class="txt"><h3>${esc(o.t)}</h3><p class="meta">Nº ${o.n} · ${esc(o.f)} · ${esc(o.k)}</p>${o.s ? `<p class="tag">${esc(o.s)}</p>` : ""}
   <div class="row"><span class="price">${eur(o.p)}</span><a class="want" href="${IG}" data-want="${o.n}">Me interesa →</a></div></div>
 </article>`;
